@@ -26,6 +26,7 @@
             <id>test</id>
             <properties>
                 <liquibase.config>db/liquibase_test.properties</liquibase.config>
+                <db.password/>
             </properties>
             <activation>
                 <activeByDefault>true</activeByDefault>
@@ -35,6 +36,7 @@
             <id>production</id>
             <properties>
                 <liquibase.config>db/liquibase.properties</liquibase.config>
+                <db.password>${env.DREAMJOB_DB_PASSWORD}</db.password>
             </properties>
         </profile>
     </profiles>
@@ -128,6 +130,7 @@
                 <version>4.15.0</version>
                 <configuration>
                     <propertyFile>${liquibase.config}</propertyFile>
+                    <password>${db.password}</password>
                 </configuration>
                 <executions>
                     <execution>

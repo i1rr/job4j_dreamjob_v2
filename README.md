@@ -11,3 +11,7 @@ With DreamJob, you can search for and apply to jobs from top companies all in on
 - Apply to jobs with just a few clicks, and keep track of your applications in your personal dashboard
 - Connect with other job seekers and share job opportunities in our community forum
 :)
+
+## PostgreSQL configuration
+
+Set `DREAMJOB_DB_PASSWORD` in the process environment for the application and the Maven production profile. The default Maven test profile uses H2.
